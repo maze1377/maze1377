@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Mahdi Akbari Zarkesh</h1>
 
-<h3 align="center">Technical Lead &middot; AI Agents and Backend Systems</h3>
+<h3 align="center">Engineering Manager &middot; Hands-on Tech Lead &middot; Distributed Systems &amp; AI</h3>
 
-<p align="center">I lead engineering teams and write production code in Python and Go. Open to Technical Lead roles.</p>
+<p align="center">I design systems for scale and still write the code, in Go and Python. Open to engineering manager and technical lead roles.</p>
 
 <p align="center">
   <a href="https://mahdiakbarizarkesh.ir"><img src="https://img.shields.io/badge/mahdiakbarizarkesh.ir-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -17,16 +17,20 @@
 
 **[Alien Intellect](https://alienintellect.ai) · Jul 2025 to Dec 2026**
 
-I owned the roadmap and architecture for an AI agent platform from concept to private beta. Handoffs between five agent contexts made it hard to keep track of work, so I led a one-month move to a shared Claude Agent SDK runtime. I wrote the Python code for persistent memory, retrieval with citations and the evals we used to check agent changes.
+I led an AI agent platform from concept to private beta and owned its roadmap and architecture. In one month, I led the AI team through a full rewrite of the agent service. Five LangGraph contexts became one shared runtime on the Claude Agent SDK. I built persistent agent memory and retrieval-augmented generation (RAG) for a general-purpose agent, so users could carry context across chats and check answers against their documents.
 
-The engineering team grew from **2 to 11 in a year**. I wrote the hiring rubric, ran interviews and set up onboarding and code review as the team grew. I used beta feedback to decide what to ship and required production eval evidence before calling an agent change done.
+I also built Skill Factory, an evaluation loop that takes an agent skill from draft to production. It cuts the cost and run time of agent tasks.
 
-**Cafe Bazaar · Sep 2020 to Aug 2025**
+The engineering team grew from **2 to 11 in a year**. I introduced two-stage interviews with shared criteria, and gave each new hire a mentor, an architecture walkthrough and a first-week assignment. I co-designed an AI-native software development lifecycle to raise engineering productivity. We plan tests with QA before coding, and AI-assisted reviews run first with final approval by engineers. Every agent change needs production evidence on quality, cost and response time.
 
-- I designed the Go endpoint for app updates and device compatibility. It handled **10,000+ requests per second at peak** with p99 latency under 70 ms. I also added a circuit breaker so app details could still load when ads failed.
+**Cafe Bazaar · Sep 2020 to Jul 2025**
+
+- I designed the Go service for app updates and device compatibility. It processed data in memory and handled **10,000+ requests per second at peak**, with p99 latency under 70 ms and **99.9% uptime**. I also built the app-details backend, which called several microservices in parallel and kept pages loading when the ad service failed.
 - I rewrote PySpark jobs in Scala and compared both versions' outputs for a week before switching. CPU use per job, measured in Grafana, fell to **about one-seventh of baseline**.
-- I consolidated and rewrote 15+ services, mostly by merging Go services. We ended up with about 40% fewer services.
-- I built a shared A/B testing library that kept experiment assignments consistent across more than five services without a network call.
+- Using domain-driven design, I merged microservices that depended on each other in business terms into single services. Average memory use fell **about 75%** and average response time **80%**, measured over one week before and after release.
+- I designed a central A/B testing system for multiple teams. A shared library kept every user in the same group across **all Cafe Bazaar services**, without a network call.
+- I designed the payment and wallet platform as a state machine, so invalid transitions could not happen, the system could recover from unexpected states, and support calls fell.
+- I brought language models into the review workflow, cutting the time to answer user reviews from **about two days to under 15 minutes**.
 
 ---
 
@@ -68,7 +72,7 @@ The engineering team grew from **2 to 11 in a year**. I wrote the hiring rubric,
 - [From Five Contexts to One: What Unifying a Production AI Agent Taught Me](https://mahdiakbarizarkesh.ir/blog/unifying-production-ai-agent)
 - [Growing an engineering team from 2 to 11 while shipping OKTAI](https://mahdiakbarizarkesh.ir/blog/growing-a-team-and-reviewing-code)
 - [Serving app updates at 10,000+ requests per second](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-update-service-at-10000-rps)
-- [What changed when we consolidated 15+ services](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-service-consolidation)
+- [What changed when we merged services with domain-driven design](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-service-consolidation)
 - [One A/B test standard across services](https://mahdiakbarizarkesh.ir/blog/one-ab-test-standard-across-services)
 - [When is a production agent change done?](https://mahdiakbarizarkesh.ir/blog/when-a-production-agent-change-is-done)
 
@@ -81,6 +85,16 @@ More on the [blog](https://mahdiakbarizarkesh.ir/blog).
 - **EdgeLinker: Practical Blockchain-Based Framework for Healthcare Fog Applications to Enhance Security in Edge-IoT Data Communications** &middot; IEEE CPSAT 2024, first author &middot; [10.1109/CPSAT64082.2024.10745419](https://doi.org/10.1109/CPSAT64082.2024.10745419) &middot; [arXiv:2408.15838](https://arxiv.org/abs/2408.15838)
 - **Blockchain-Based IoT Framework with In-Depth Security Analysis and Performance Benchmarks for Real-World Healthcare Fog Applications** &middot; Scientia Iranica, Transactions D, 2025 &middot; [10.24200/sci.2025.66018.9798](https://doi.org/10.24200/sci.2025.66018.9798)
 - **Energy-Aware Workflow Scheduling in Fog Computing Using a Hybrid Chaotic Algorithm** &middot; The Journal of Supercomputing (Springer), 2023 &middot; [10.1007/s11227-023-05330-z](https://doi.org/10.1007/s11227-023-05330-z)
+
+---
+
+## Talks and teaching
+
+- **Cafe Bazaar's update service architecture** &middot; Sharif University Job Fair, 2024 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/bazaar-update-service-challenges)
+- **Governance Models for Open Source Projects** &middot; Software Freedom Day Mashhad, 2023 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/software-freedom-day-mashhad)
+- **Django and Go bootcamps at Quera** &middot; as a Cafe Bazaar instructor, 2024 &middot; [how I teach](https://mahdiakbarizarkesh.ir/blog/teaching-golang-python-bootcamps)
+
+More on the [Research page](https://mahdiakbarizarkesh.ir/research/#talks).
 
 ---
 
