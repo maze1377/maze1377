@@ -24,14 +24,14 @@ At **Cafe Bazaar**, the updates endpoint had to find an app version that would a
 
 ## Writing
 
-- [Why I brought five agent contexts into one](https://mahdiakbarizarkesh.ir/blog/unifying-production-ai-agent)
-- [Growing an engineering team from 2 to 11 while shipping OKTAI](https://mahdiakbarizarkesh.ir/blog/growing-a-team-and-reviewing-code)
-- [Serving app updates at 10,000+ requests per second](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-update-service-at-10000-rps)
-- [What changed when we merged services with domain-driven design](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-service-consolidation)
-- [One A/B test standard across services](https://mahdiakbarizarkesh.ir/blog/one-ab-test-standard-across-services)
-- [When is a production agent change done?](https://mahdiakbarizarkesh.ir/blog/when-a-production-agent-change-is-done)
+- [Why I brought five agent contexts into one](https://mahdiakbarizarkesh.ir/blog/unifying-production-ai-agent/)
+- [Growing an engineering team from 2 to 11 while shipping OKTAI](https://mahdiakbarizarkesh.ir/blog/growing-a-team-and-reviewing-code/)
+- [Serving app updates at 10,000+ requests per second](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-update-service-at-10000-rps/)
+- [What changed when we merged services with domain-driven design](https://mahdiakbarizarkesh.ir/blog/cafe-bazaar-service-consolidation/)
+- [One A/B test standard across services](https://mahdiakbarizarkesh.ir/blog/one-ab-test-standard-across-services/)
+- [When is a production agent change done?](https://mahdiakbarizarkesh.ir/blog/when-a-production-agent-change-is-done/)
 
-More on the [blog](https://mahdiakbarizarkesh.ir/blog).
+More on the [blog](https://mahdiakbarizarkesh.ir/blog/).
 
 ## Research
 
@@ -41,9 +41,9 @@ More on the [blog](https://mahdiakbarizarkesh.ir/blog).
 
 ## Talks and teaching
 
-- **Cafe Bazaar's update service architecture** &middot; Sharif University Job Fair, 2024 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/bazaar-update-service-challenges)
-- **Governance Models for Open Source Projects** &middot; Software Freedom Day Mashhad, 2023 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/software-freedom-day-mashhad)
-- **Django and Go bootcamps at Quera** &middot; as a Cafe Bazaar instructor, 2024 &middot; [how I teach](https://mahdiakbarizarkesh.ir/blog/teaching-golang-python-bootcamps)
+- **Cafe Bazaar's update service architecture** &middot; Sharif University Job Fair, 2024 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/bazaar-update-service-challenges/)
+- **Governance Models for Open Source Projects** &middot; Software Freedom Day Mashhad, 2023 &middot; [write-up](https://mahdiakbarizarkesh.ir/blog/software-freedom-day-mashhad/)
+- **Django and Go bootcamps at Quera** &middot; as a Cafe Bazaar instructor, 2024 &middot; [how I teach](https://mahdiakbarizarkesh.ir/blog/teaching-golang-python-bootcamps/)
 
 More on the [Research page](https://mahdiakbarizarkesh.ir/research/#talks).
 
